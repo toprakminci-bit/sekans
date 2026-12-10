@@ -86,6 +86,55 @@ Other features:
 
 Sekans is free and exports have no watermark. Optional Premium features are available. It is built by a solo developer, and feedback is welcome at https://github.com/toprakminci-bit/sekans/issues</Char_Desc_2000>
     </English>
+    <German>
+      <Keywords>Videoeditor, Stille entfernen, automatischer Schnitt, Untertitel, Podcast, Stream, kostenlos</Keywords>
+      <Char_Desc_45>Kostenloser Videoeditor für lange Aufnahmen</Char_Desc_45>
+      <Char_Desc_80>Gratis-Videoeditor, der Stille und Füllwörter aus langen Aufnahmen schneidet</Char_Desc_80>
+      <Char_Desc_250>Sekans ist ein kostenloser Videoeditor für Windows. Er schneidet Stille, lange Pausen und Füllwörter automatisch heraus, listet jeden Schnitt mit Anhören- und Wiederherstellen-Knopf auf, erstellt Untertitel und schlägt Kapitel vor.</Char_Desc_250>
+      <Char_Desc_450>Sekans ist ein kostenloser Videoeditor für Windows 10/11 für lange Aufnahmen wie Streams, Podcasts, Unterricht und Gameplay. Er schneidet Stille, lange Pausen und Füllwörter (äh, ähm) automatisch heraus. Jeder Schnitt steht mit Grund in einer Liste, mit Anhören- und Wiederherstellen-Knopf. Dazu: automatische Untertitel, Kapitel- und Titelvorschläge und eine normale Mehrspur-Zeitleiste. Kein Wasserzeichen.</Char_Desc_450>
+    </German>
+    <Spanish>
+      <Keywords>editor de video, eliminar silencios, corte automático, subtítulos, podcast, stream, gratis</Keywords>
+      <Char_Desc_45>Editor de video gratis para videos largos</Char_Desc_45>
+      <Char_Desc_80>Editor de video gratis que corta silencios y muletillas de grabaciones largas</Char_Desc_80>
+      <Char_Desc_250>Sekans es un editor de video gratuito para Windows. Corta silencios, pausas largas y muletillas automáticamente, muestra cada corte con botones Escuchar y Restaurar, genera subtítulos y sugiere capítulos y título.</Char_Desc_250>
+      <Char_Desc_450>Sekans es un editor de video gratuito para Windows 10/11 pensado para grabaciones largas: streams, podcasts, clases y gameplay. Corta silencios, pausas largas y muletillas (eh, este) automáticamente. Cada corte aparece en una lista con su motivo y botones Escuchar y Restaurar. Además: subtítulos automáticos, sugerencias de capítulos y título y una línea de tiempo multipista. Sin marca de agua.</Char_Desc_450>
+    </Spanish>
+    <French>
+      <Keywords>éditeur vidéo, supprimer les silences, montage automatique, sous-titres, podcast, stream, gratuit</Keywords>
+      <Char_Desc_45>Éditeur vidéo gratuit pour longues vidéos</Char_Desc_45>
+      <Char_Desc_80>Éditeur vidéo gratuit qui coupe silences et tics des longs enregistrements</Char_Desc_80>
+      <Char_Desc_250>Sekans est un éditeur vidéo gratuit pour Windows. Il coupe automatiquement les silences, les longues pauses et les tics de langage, liste chaque coupe avec des boutons Écouter et Restaurer, crée des sous-titres et propose des chapitres.</Char_Desc_250>
+      <Char_Desc_450>Sekans est un éditeur vidéo gratuit pour Windows 10/11 conçu pour les longs enregistrements : streams, podcasts, cours et gameplay. Il coupe automatiquement les silences, les longues pauses et les tics de langage (euh, bah). Chaque coupe figure dans une liste avec sa raison et des boutons Écouter et Restaurer. Également : sous-titres automatiques, suggestions de chapitres et de titre, timeline multipiste. Sans filigrane.</Char_Desc_450>
+    </French>
+    <Portuguese>
+      <Keywords>editor de vídeo, remover silêncios, corte automático, legendas, podcast, live, grátis</Keywords>
+      <Char_Desc_45>Editor de vídeo grátis para gravações longas</Char_Desc_45>
+      <Char_Desc_80>Editor de vídeo grátis que corta silêncios e vícios de fala de gravações longas</Char_Desc_80>
+      <Char_Desc_250>Sekans é um editor de vídeo gratuito para Windows. Corta silêncios, pausas longas e vícios de linguagem automaticamente, lista cada corte com botões Ouvir e Restaurar, cria legendas e sugere capítulos e título.</Char_Desc_250>
+      <Char_Desc_450>Sekans é um editor de vídeo gratuito para Windows 10/11 feito para gravações longas: lives, podcasts, aulas e gameplay. Corta silêncios, pausas longas e vícios de linguagem (é, tipo) automaticamente. Cada corte aparece numa lista com o motivo e botões Ouvir e Restaurar. Também: legendas automáticas, sugestões de capítulos e título e uma linha do tempo multipista. Sem marca d'água.</Char_Desc_450>
+    </Portuguese>
+    <Russian>
+      <Keywords>видеоредактор, удаление тишины, автоматический монтаж, субтитры, подкаст, стрим, бесплатно</Keywords>
+      <Char_Desc_45>Бесплатный видеоредактор для длинных записей</Char_Desc_45>
+      <Char_Desc_80>Бесплатный видеоредактор: вырезает тишину и слова-паразиты из длинных записей</Char_Desc_80>
+      <Char_Desc_250>Sekans — бесплатный видеоредактор для Windows. Автоматически вырезает тишину, длинные паузы и слова-паразиты, показывает каждый вырез с кнопками «Прослушать» и «Вернуть», создаёт субтитры и предлагает главы и название.</Char_Desc_250>
+      <Char_Desc_450>Sekans — бесплатный видеоредактор для Windows 10/11 для длинных записей: стримов, подкастов, уроков и геймплея. Он автоматически вырезает тишину, длинные паузы и слова-паразиты (э-э, ну). Каждый вырез показан в списке с причиной и кнопками «Прослушать» и «Вернуть». Также: автоматические субтитры, предложения глав и названия, обычная многодорожечная шкала времени. Без водяного знака.</Char_Desc_450>
+    </Russian>
+    <Arabic>
+      <Keywords>محرر فيديو, إزالة الصمت, قص تلقائي, ترجمة, بودكاست, بث, مجاني</Keywords>
+      <Char_Desc_45>محرر فيديو مجاني للتسجيلات الطويلة</Char_Desc_45>
+      <Char_Desc_80>محرر فيديو مجاني يقص الصمت وكلمات الحشو من التسجيلات الطويلة</Char_Desc_80>
+      <Char_Desc_250>Sekans محرر فيديو مجاني لنظام ويندوز. يقص الصمت والتوقفات الطويلة وكلمات الحشو تلقائيًا، ويعرض كل قصة مع زري استماع واستعادة، وينشئ ترجمة تلقائية ويقترح فصولًا وعنوانًا.</Char_Desc_250>
+      <Char_Desc_450>Sekans محرر فيديو مجاني لويندوز 10/11 مصمم للتسجيلات الطويلة مثل البث المباشر والبودكاست والدروس واللعب. يقص الصمت والتوقفات الطويلة وكلمات الحشو تلقائيًا. تظهر كل قصة في قائمة مع سببها وزري استماع واستعادة. ويوفر أيضًا ترجمة تلقائية واقتراحات للفصول والعنوان وخط زمني متعدد المسارات. بدون علامة مائية، والواجهة متوفرة بالعربية.</Char_Desc_450>
+    </Arabic>
+    <Turkish>
+      <Keywords>video editörü, sessizlik kesme, otomatik kurgu, altyazı, podcast, yayın kaydı, ücretsiz</Keywords>
+      <Char_Desc_45>Uzun kayıtlar için ücretsiz video editörü</Char_Desc_45>
+      <Char_Desc_80>Uzun kayıtlardaki sessizliği ve dolgu sözcüklerini kesen ücretsiz video editörü</Char_Desc_80>
+      <Char_Desc_250>Sekans, Windows için ücretsiz bir video editörüdür. Sessizlikleri, uzun duraklamaları ve "ıı, şey" gibi dolgu sözcüklerini kendiliğinden keser, her kesimi Dinle ve Geri ekle düğmeleriyle listeler, altyazı yazar ve bölüm önerir.</Char_Desc_250>
+      <Char_Desc_450>Sekans, Windows 10/11 için uzun kayıtlara (yayın, podcast, ders, oyun) yönelik ücretsiz bir video editörüdür. Sessizlikleri, uzun duraklamaları ve "ıı, şey" gibi dolgu sözcüklerini kendiliğinden keser. Her kesim nedeniyle birlikte, Dinle ve Geri ekle düğmeleriyle listelenir. Ayrıca otomatik altyazı, bölüm ve başlık önerisi ile çok kanallı zaman çizelgesi vardır. Filigran yok.</Char_Desc_450>
+    </Turkish>
   </Program_Descriptions>
   <Web_Info>
     <Application_URLs>
