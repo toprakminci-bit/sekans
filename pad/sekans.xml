@@ -128,6 +128,13 @@ Sekans is free and exports have no watermark. Optional Premium features are avai
       <Char_Desc_250>Sekans محرر فيديو مجاني لنظام ويندوز. يقص الصمت والتوقفات الطويلة وكلمات الحشو تلقائيًا، ويعرض كل قصة مع زري استماع واستعادة، وينشئ ترجمة تلقائية ويقترح فصولًا وعنوانًا.</Char_Desc_250>
       <Char_Desc_450>Sekans محرر فيديو مجاني لويندوز 10/11 مصمم للتسجيلات الطويلة مثل البث المباشر والبودكاست والدروس واللعب. يقص الصمت والتوقفات الطويلة وكلمات الحشو تلقائيًا. تظهر كل قصة في قائمة مع سببها وزري استماع واستعادة. ويوفر أيضًا ترجمة تلقائية واقتراحات للفصول والعنوان وخط زمني متعدد المسارات. بدون علامة مائية، والواجهة متوفرة بالعربية.</Char_Desc_450>
     </Arabic>
+    <Romanian>
+      <Keywords>editor video, eliminare liniste, taiere automata, subtitrari, podcast, stream, gratuit</Keywords>
+      <Char_Desc_45>Editor video gratuit pentru inregistrari lungi</Char_Desc_45>
+      <Char_Desc_80>Editor video gratuit care taie linistea si cuvintele de umplutura</Char_Desc_80>
+      <Char_Desc_250>Sekans este un editor video gratuit pentru Windows. Taie automat linistea, pauzele lungi si cuvintele de umplutura, afiseaza fiecare taietura cu butoane Asculta si Restabileste, creeaza subtitrari si sugereaza capitole.</Char_Desc_250>
+      <Char_Desc_450>Sekans este un editor video gratuit pentru Windows 10/11, gandit pentru inregistrari lungi: streamuri, podcasturi, lectii si gameplay. Taie automat linistea, pauzele lungi si cuvintele de umplutura. Fiecare taietura apare intr-o lista cu motivul si butoane Asculta si Restabileste. In plus: subtitrari automate, sugestii de capitole si titlu si o cronologie cu mai multe piste. Fara watermark.</Char_Desc_450>
+    </Romanian>
     <Turkish>
       <Keywords>video editörü, sessizlik kesme, otomatik kurgu, altyazı, podcast, yayın kaydı, ücretsiz</Keywords>
       <Char_Desc_45>Uzun kayıtlar için ücretsiz video editörü</Char_Desc_45>
