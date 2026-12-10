@@ -1,0 +1,109 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<XML_DIZ_INFO>
+  <MASTER_PAD_VERSION_INFO>
+    <MASTER_PAD_VERSION>4.0</MASTER_PAD_VERSION>
+    <MASTER_PAD_EDITOR>Hand-written</MASTER_PAD_EDITOR>
+    <MASTER_PAD_INFO>Portable Application Description, or PAD for short, is a data set that is used by shareware authors to disseminate information to anyone interested in their software products. To find out more go to http://pad.asp-software.org</MASTER_PAD_INFO>
+  </MASTER_PAD_VERSION_INFO>
+  <Company_Info>
+    <Company_Name>Sekans</Company_Name>
+    <Address_1></Address_1>
+    <Address_2></Address_2>
+    <City_Town></City_Town>
+    <State_Province></State_Province>
+    <Zip_Postal_Code></Zip_Postal_Code>
+    <Country>Turkey</Country>
+    <Company_WebSite_URL>https://sekansmedia.com</Company_WebSite_URL>
+    <Contact_Info>
+      <Author_First_Name>Osman</Author_First_Name>
+      <Author_Last_Name></Author_Last_Name>
+      <Author_Email>osman.eke01@gmail.com</Author_Email>
+      <Contact_First_Name>Osman</Contact_First_Name>
+      <Contact_Last_Name></Contact_Last_Name>
+      <Contact_Email>osman.eke01@gmail.com</Contact_Email>
+    </Contact_Info>
+    <Support_Info>
+      <Sales_Email>osman.eke01@gmail.com</Sales_Email>
+      <Support_Email>osman.eke01@gmail.com</Support_Email>
+      <General_Email>osman.eke01@gmail.com</General_Email>
+      <Sales_Phone></Sales_Phone>
+      <Support_Phone></Support_Phone>
+      <General_Phone></General_Phone>
+      <Fax_Phone></Fax_Phone>
+    </Support_Info>
+  </Company_Info>
+  <Program_Info>
+    <Program_Name>Sekans</Program_Name>
+    <Program_Version>0.1.10</Program_Version>
+    <Program_Release_Month>12</Program_Release_Month>
+    <Program_Release_Day>10</Program_Release_Day>
+    <Program_Release_Year>2026</Program_Release_Year>
+    <Program_Cost_Dollars>0</Program_Cost_Dollars>
+    <Program_Cost_Other_Code></Program_Cost_Other_Code>
+    <Program_Cost_Other></Program_Cost_Other>
+    <Program_Type>Freeware</Program_Type>
+    <Program_Release_Status>Minor Update</Program_Release_Status>
+    <Program_Install_Support>Install and Uninstall</Program_Install_Support>
+    <Program_OS_Support>Win10 x64,Win11</Program_OS_Support>
+    <Program_Language>English,Turkish,German,Spanish,French,Portuguese,Russian,Arabic,Hindi,Indonesian</Program_Language>
+    <Program_Change_Info>If the picture is shorter than the sound after a cut, the last frame now holds until the sound ends, so a video never ends on a black screen.</Program_Change_Info>
+    <Program_Specific_Category>Video Editing</Program_Specific_Category>
+    <Program_Category_Class>Audio &amp; Multimedia::Video Tools</Program_Category_Class>
+    <Program_System_Requirements>Windows 10 or 11, 64-bit</Program_System_Requirements>
+    <File_Info>
+      <File_Size_Bytes>287849563</File_Size_Bytes>
+      <File_Size_K>281103</File_Size_K>
+      <File_Size_MB>274.52</File_Size_MB>
+    </File_Info>
+    <Expire_Info>
+      <Has_Expire_Info>N</Has_Expire_Info>
+      <Expire_Count></Expire_Count>
+      <Expire_Based_On>Days</Expire_Based_On>
+      <Expire_Other_Info></Expire_Other_Info>
+      <Expire_Month></Expire_Month>
+      <Expire_Day></Expire_Day>
+      <Expire_Year></Expire_Year>
+    </Expire_Info>
+  </Program_Info>
+  <Program_Descriptions>
+    <English>
+      <Keywords>video editor, silence remover, auto cut, automatic captions, subtitles, podcast editor, stream editor, gameplay editor, free video editor, filler word remover</Keywords>
+      <Char_Desc_45>Free video editor that cuts long recordings</Char_Desc_45>
+      <Char_Desc_80>Free video editor that cuts silences and filler words out of long recordings</Char_Desc_80>
+      <Char_Desc_250>Sekans is a free Windows video editor for long recordings. It cuts silences, long pauses and filler words automatically, lists every cut so you can listen and restore it, writes captions and suggests chapters and a title.</Char_Desc_250>
+      <Char_Desc_450>Sekans is a free Windows video editor for long recordings such as streams, podcasts, lessons and gameplay. It cuts silences, long pauses and filler words (um, uh) automatically. Every cut is listed with its reason and a Listen and Restore button, so a single bad cut can be undone. It also writes captions, suggests chapters and a title, and has a regular multi-track timeline for manual editing.</Char_Desc_450>
+      <Char_Desc_2000>Sekans is a free video editor for Windows 10 and 11, built for people who record long material: streams, podcasts, recorded lessons, tutorials and gameplay.
+
+Drop a recording in and Sekans makes the first cut for you. It removes silences, long pauses and filler words such as "um" and "uh". Every cut appears in a list with its reason, a Listen button and a Restore button, so you can check the cuts quickly and put back any cut that was wrong without touching the rest. Your original file is never modified.
+
+Other features:
+- Automatic captions that you can edit on the timeline.
+- Chapter and title suggestions for long videos.
+- Privacy blur for personal information such as email addresses or phone numbers shown on screen.
+- Background removal without a green screen.
+- A regular multi-track timeline for manual editing.
+- Interface in 10 languages, including English and Turkish.
+
+Sekans is free and exports have no watermark. Optional Premium features are available. It is built by a solo developer, and feedback is welcome at https://github.com/toprakminci-bit/sekans/issues</Char_Desc_2000>
+    </English>
+  </Program_Descriptions>
+  <Web_Info>
+    <Application_URLs>
+      <Application_Info_URL>https://sekansmedia.com</Application_Info_URL>
+      <Application_Order_URL>https://sekansmedia.com</Application_Order_URL>
+      <Application_Screenshot_URL>https://sekansmedia.com/medya/en/editor.jpg</Application_Screenshot_URL>
+      <Application_Icon_URL>https://raw.githubusercontent.com/toprakminci-bit/sekans/main/pad/sekans-icon-128.png</Application_Icon_URL>
+      <Application_XML_File_URL>https://raw.githubusercontent.com/toprakminci-bit/sekans/main/pad/sekans.xml</Application_XML_File_URL>
+    </Application_URLs>
+    <Download_URLs>
+      <Primary_Download_URL>https://indir.sekansmedia.com/Sekans-Kurulum-0.1.10.exe</Primary_Download_URL>
+      <Secondary_Download_URL></Secondary_Download_URL>
+      <Additional_Download_URL_1></Additional_Download_URL_1>
+      <Additional_Download_URL_2></Additional_Download_URL_2>
+    </Download_URLs>
+  </Web_Info>
+  <Permissions>
+    <Distribution_Permissions>Sekans may be listed on software download sites free of charge. Please link to https://sekansmedia.com or use the download URL in this file.</Distribution_Permissions>
+    <EULA>See https://sekansmedia.com</EULA>
+  </Permissions>
+</XML_DIZ_INFO>
