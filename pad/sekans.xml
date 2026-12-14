@@ -34,9 +34,9 @@
   </Company_Info>
   <Program_Info>
     <Program_Name>Sekans</Program_Name>
-    <Program_Version>0.1.10</Program_Version>
+    <Program_Version>0.1.15</Program_Version>
     <Program_Release_Month>12</Program_Release_Month>
-    <Program_Release_Day>10</Program_Release_Day>
+    <Program_Release_Day>13</Program_Release_Day>
     <Program_Release_Year>2026</Program_Release_Year>
     <Program_Cost_Dollars>0</Program_Cost_Dollars>
     <Program_Cost_Other_Code></Program_Cost_Other_Code>
@@ -46,14 +46,14 @@
     <Program_Install_Support>Install and Uninstall</Program_Install_Support>
     <Program_OS_Support>Win10 x64,Win11</Program_OS_Support>
     <Program_Language>English,Turkish,German,Spanish,French,Portuguese,Russian,Arabic,Hindi,Indonesian</Program_Language>
-    <Program_Change_Info>If the picture is shorter than the sound after a cut, the last frame now holds until the sound ends, so a video never ends on a black screen.</Program_Change_Info>
+    <Program_Change_Info>Bug fixes and stability improvements.</Program_Change_Info>
     <Program_Specific_Category>Video Editing</Program_Specific_Category>
     <Program_Category_Class>Audio &amp; Multimedia::Multimedia Creation Tools</Program_Category_Class>
     <Program_System_Requirements>Windows 10 or 11, 64-bit</Program_System_Requirements>
     <File_Info>
-      <File_Size_Bytes>287849563</File_Size_Bytes>
-      <File_Size_K>281103</File_Size_K>
-      <File_Size_MB>274.52</File_Size_MB>
+      <File_Size_Bytes>288189544</File_Size_Bytes>
+      <File_Size_K>281435</File_Size_K>
+      <File_Size_MB>274.84</File_Size_MB>
     </File_Info>
     <Expire_Info>
       <Has_Expire_Info>N</Has_Expire_Info>
@@ -152,7 +152,7 @@ Sekans is free and exports have no watermark. Optional Premium features are avai
       <Application_XML_File_URL>https://raw.githubusercontent.com/toprakminci-bit/sekans/main/pad/sekans.xml</Application_XML_File_URL>
     </Application_URLs>
     <Download_URLs>
-      <Primary_Download_URL>https://indir.sekansmedia.com/Sekans-Kurulum-0.1.10.exe</Primary_Download_URL>
+      <Primary_Download_URL>https://indir.sekansmedia.com/Sekans-Kurulum-0.1.15.exe</Primary_Download_URL>
       <Secondary_Download_URL></Secondary_Download_URL>
       <Additional_Download_URL_1></Additional_Download_URL_1>
       <Additional_Download_URL_2></Additional_Download_URL_2>
